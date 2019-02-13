@@ -8,5 +8,5 @@ Welcome to the Alexandria wiki!
 
 ## Related or Competitive Products and Services
 
-[BookMooch](http://bookmooch.com/)
+[BookMooch](http://bookmooch.com/)  
 [BookCrossing](https://www.bookcrossing.com/)
