@@ -134,6 +134,20 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 
 # Glossary
 
+**User**: [A person or thing that uses](https://www.dictionary.com/browse/user). In the case of our app, a user is a person who uses our app.
+
+**ISBN**: [A unique, internationally utilized number code assigned to books for the purposes of identification and inventory control](https://www.dictionary.com/browse/international-standard-book-number). Our app uses ISBN to uniquely identify books for users to browse.
+
+**Book**: [A handwritten or printed work of fiction or nonfiction, usually on sheets of paper fastened or bound together within covers](https://www.dictionary.com/browse/book).
+
+**Owner**: [A person who owns; possessor; proprietor](https://www.dictionary.com/browse/owner). In the case of our app, an owner is a user that has listed books for other users to see and request to borrow.
+
+**Borrow**: [To take or obtain with the promise to return the same or an equivalent](https://www.dictionary.com/browse/borrow). 
+
+**Borrower**: [A person or organization that takes and uses something belonging to someone else with the intention of returning it](https://en.oxforddictionaries.com/definition/borrower). In our app, borrowers are users that are borrowing, or looking to borrow, books.
+
+**Request**: [The act of asking for something to be given or done](https://www.dictionary.com/browse/request). In the context of our app, borrowers can ask owners to lend them a book. Owners will be notified of requests on the books they own, and can either accept or decline them.
+
 # References
 
 ## Related or Competitive Products and Services
