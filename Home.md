@@ -1,6 +1,5 @@
 Welcome to the Alexandria wiki!
 
-# Requirements Specification
 
 ## Related or Competitive Products and Services
 
