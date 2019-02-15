@@ -1,10 +1,10 @@
-# Login
+## Login
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/login.png)
-# Sign Up Screen
+## Sign Up Screen
 
-# Sign Up Screen with Add Picture Menu
+## Sign Up Screen with Add Picture Menu
 
-# Exchange Screen with Due Dates
+## Exchange Screen with Due Dates
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/exchange.png)
 # Exchange Screen with Status
 
