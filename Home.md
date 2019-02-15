@@ -75,23 +75,28 @@ Planned release: Project part 4
 
 US 04.01.01
 As a borrower, I want to request a book that is not currently accepted or borrowed.  to be able to borrow that book.  
-Story points: 2
+Story points: 2  
+Planned release: Project part 4
 
 US 04.02.01
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.  to know the state of my requests.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 US 04.02.02
 As a borrower, I want to be able to cancel my existing request in case I am not interested in it anymore.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 US 04.03.01
 As an owner, I want to be notified of a request.  to immediately know there is a new request for a book.   
-Story points: 2
+Story points: 2  
+Planned release: Project part 5
 
 US 04.04.01
 As an owner, I want to view all the requests on one of my books.  to choose a borrower.   
-Story points: 2
+Story points: 2  
+Planned release: Project part 5
 
 ### Accepting
 
