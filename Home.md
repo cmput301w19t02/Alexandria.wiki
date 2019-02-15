@@ -125,15 +125,18 @@ Planned release: Project part 5
 
 US 06.01.01
 As an owner, I want to hand over a book by scanning the book's ISBN code and denoting the book as borrowed.  so I do not have to manually change the status of the book.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 4
 
 US 06.02.01
 As a borrower, I want to receive an accepted book by scanning the book ISBN code  to confirm I have borrowed it.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 4
 
 US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.  so that I can keep track which book I currently have and have not to return.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 4
 
 ### Returning
 
