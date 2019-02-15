@@ -1,4 +1,4 @@
-## Login
+###  Login
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/login.png)
 ## Sign Up Screen
 
