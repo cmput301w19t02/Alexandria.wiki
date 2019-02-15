@@ -1,9 +1,7 @@
 ###  Login
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/login.png)
 ### Sign Up Screen
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Signup.png)
-### Sign Up Screen with Add Picture Menu
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Signup%20%E2%80%93%201.png)
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Signup%20-%201.png)
 ### Exchange Screen with Due Dates
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/exchange.png)
 ### Exchange Screen with Status
@@ -17,9 +15,9 @@
 ### Book Image
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/image_view.png)
 ### Borrower Notification
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/notification.png)
+![]https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/notification.png()
 ### Loaner Notification
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/notification%20%E2%80%93%201.png)
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Notification%20-%201.png)
 ### Library Screen
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/library.png)
 ### Book in User's Library Screen
@@ -40,17 +38,16 @@
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/messages.png)
 ### Conversation Screen
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/messaging.png)
-### Conversation Screen with Menu Shown
-![]()
 ### Conversation Screen Unaccepted Screen
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Requesting.png)
 ### Conversation Screen Waiting for Accepted Screen
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/messaging_block_user.png)
-### Block User Screen
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/View%20Profile%20Block%20User.png)
-
 ### Other User's Profile Screen
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/View%20Profile.png)
+### Other User's Profile Screen with Menu Shown
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/View%20Profile%20Ellipses%20Shown.png)
+### Block User Screen
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/View%20Profile%20Block%20User.png)
 ### Send Location Screen
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/geotagging.png)
 ### Profile Screen
