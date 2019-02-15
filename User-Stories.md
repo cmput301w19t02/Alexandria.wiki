@@ -191,8 +191,6 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 Story points: 1  
 Planned release: Project part 5
 
-# Requirements Specification
-
 ## Release Planning summary
 Project part 4: 28 Story points  
 Project part 5: 21 Story points
