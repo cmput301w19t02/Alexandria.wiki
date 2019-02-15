@@ -142,10 +142,12 @@ Story points: 1
 ### Location
 
 US 09.01.01
-As an owner, I want to specify a geo location on a map of where the borrower can receive a book when I accept the request.  so that I can let the borrower know where to pick it up. 
+As an owner, I want to specify a geo location on a map of where the borrower can receive a book when I accept the request.  so that I can let the borrower know where to pick it up.  
+Story points: 3
 
 US 09.02.01
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing.  so that I know where to meet the owner.
+As a borrower, I want to view the geo location of where to receive a book I will be borrowing.  so that I know where to meet the owner.  
+Story points: 1
 
 
 ### "Wow"
