@@ -140,7 +140,7 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 
 **Book**: [A handwritten or printed work of fiction or nonfiction, usually on sheets of paper fastened or bound together within covers](https://www.dictionary.com/browse/book).
 
-**Owner**: [A person who owns; possessor; proprietor](https://www.dictionary.com/browse/owner). In the case of our app, an owner is a user that has listed books for other users to see and request to borrow.
+**Owner**: [A person who owns; possessor; proprietor](https://www.dictionary.com/browse/owner). In the case of our app, an owner is a user that has books for other users to see and request to borrow.
 
 **Borrow**: [To take or obtain with the promise to return the same or an equivalent](https://www.dictionary.com/browse/borrow). 
 
