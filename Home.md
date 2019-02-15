@@ -127,7 +127,8 @@ Story points: 1
 ### Photographs
 
 US 08.01.01
-As an owner, I want to optionally attach a photograph to a book of mine.  so that I can provide visual identification of the book.
+As an owner, I want to optionally attach a photograph to a book of mine.  so that I can provide visual identification of the book.  
+Story points: 2
 
 US 08.02.01
 As an owner, I want to delete any attached photograph for a book of mine.  so that I can remove a picture I do not like.
