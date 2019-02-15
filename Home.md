@@ -38,7 +38,7 @@ Story points: 1
 ### User profile
 
 US 02.01.01
-As an owner or borrower, I want a profile with a unique username and my contact information. so other users can contact me. 
+As an owner or borrower, I want a profile with a unique username and my contact information. so other users can contact me.  
 Story points: 3
 
 US 02.02.01
