@@ -89,34 +89,34 @@ Story points: 1
 Planned release: Project part 5
 
 US 04.03.01
-As an owner, I want to be notified of a request.  to immediately know there is a new request for a book.   
+As an owner, I want to be notified of a request so that I can immediately know there is a new request for a book.   
 Story points: 2  
 Planned release: Project part 5
 
 US 04.04.01
-As an owner, I want to view all the requests on one of my books.  to choose a borrower.   
+As an owner, I want to view all the requests on one of my books so that I can choose a borrower.   
 Story points: 2  
 Planned release: Project part 5
 
 ### Accepting
 
 US 05.01.01
-As an owner, I want to accept a request on one of my books.(Any other requests are declined.)  to let a user borrow it, and decline all other requests on the book automatically.  
+As an owner, I want to accept a request on one of my books (Any other requests are declined) so that I can let a user borrow it, and decline all other requests on the book automatically.  
 Story points: 2  
 Planned release: Project part 5
 
 US 05.02.01
-As an owner, I want to decline a request on one of my books.  to let a borrower know they cannot borrow it.  
+As an owner, I want to decline a request on one of my books so that I can let a borrower know they cannot borrow it.  
 Story points: 1  
 Planned release: Project part 5
 
 US 05.03.01
-As a borrower, I want to be notified of an accepted request.  to immediately know I can borrow the book.  
+As a borrower, I want to be notified of an accepted request so that I can immediately know I can borrow the book.  
 Story points: 1  
 Planned release: Project part 5
 
 US 05.04.01
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.  to remind me which books I still need to pick up.  
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I can remind me which books I still need to pick up.  
 Story points: 1  
 Planned release: Project part 5
 
@@ -124,24 +124,24 @@ Planned release: Project part 5
 ### Borrowing
 
 US 06.01.01
-As an owner, I want to hand over a book by scanning the book's ISBN code and denoting the book as borrowed.  so I do not have to manually change the status of the book.  
+As an owner, I want to hand over a book by scanning the book's ISBN code and denoting the book as borrowed so I do not have to manually change the status of the book.  
 Story points: 1  
 Planned release: Project part 4
 
 US 06.02.01
-As a borrower, I want to receive an accepted book by scanning the book ISBN code  to confirm I have borrowed it.  
+As a borrower, I want to receive an accepted book by scanning the book ISBN code so that I can confirm I have borrowed it.  
 Story points: 1  
 Planned release: Project part 4
 
 US 06.03.01
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.  so that I can keep track which book I currently have and have not to return.  
+As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I can keep track which book I currently have and have not to return.  
 Story points: 1  
 Planned release: Project part 4
 
 ### Returning
 
 US 07.01.01
-As a borrower, I want to hand over a book I borrowed to the owner by scanning the book ISBN code.  so that I can confirm it is returned.  
+As a borrower, I want to hand over a book I borrowed to the owner by scanning the book ISBN code so that I can confirm it is returned.  
 Story points: 1  
 Planned release: Project part 4
 
