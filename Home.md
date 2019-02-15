@@ -10,7 +10,7 @@ Story points: 1
 
 US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN). to add a book to the system easier.  
-Story points: 2
+Story points: 3
 
 US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. to know if the book can be requested or borrowed or not.  
