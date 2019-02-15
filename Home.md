@@ -37,12 +37,15 @@ Story points: 1
 
 US 02.01.01
 As an owner or borrower, I want a profile with a unique username and my contact information. so other users can contact me. 
+Story points: 3
 
 US 02.02.01
-As an owner or borrower, I want to edit the contact information in my profile.  to provide correct and up-to-date contact information.
+As an owner or borrower, I want to edit the contact information in my profile.  to provide correct and up-to-date contact information.  
+Story points: 1
 
 US 02.03.01
-As an owner or borrower, I want to retrieve and show the profile of a presented username.  to be able to access their contact information.
+As an owner or borrower, I want to retrieve and show the profile of a presented username.  to be able to access their contact information.  
+Story points: 1
 
 
 ### Searching
