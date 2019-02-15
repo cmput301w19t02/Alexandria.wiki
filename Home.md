@@ -1,10 +1,8 @@
 Welcome to the Alexandria wiki!
 
 # Requirements Specification
-  
-  
-   
-# User Stories
+
+## User Stories
 
 ### Books
 
