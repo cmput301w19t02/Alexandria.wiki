@@ -21,7 +21,7 @@ Story points: 1
 Planned release: Project part 4
 
 US 01.05.01
-As an owner, I want to view a list of all my books, filtered by status so that I can that my library is organized.  
+As an owner, I want to view a list of all my books, filtered by status so that I can have my library organized.  
 Story points: 1  
 Planned release: Project part 5
 
@@ -56,12 +56,12 @@ Planned release: Project part 5
 ### Searching
 
 US 03.01.01
-As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords so that I can find available books that match my description.  
+As a borrower, I want to specify a set of keywords and search for all books that are not currently accepted or borrowed whose description contains all the keywords so that I can find available books that match my description.  
 Story points: 3  
 Planned release: Project part 4
 
 US 03.02.01
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status so that I can request a book that following my search criteria.   
+As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status so that I can request a book that suits my search criteria.   
 Story points: 2  
 Planned release: Project part 4
 
@@ -78,12 +78,12 @@ Story points: 1
 Planned release: Project part 5
 
 US 04.02.02
-As a borrower, I want to be able to cancel my existing request in case I am not interested in it anymore.  
+As a borrower, I want to be able to cancel my existing request so that I can let the owner know I am not interested in it anymore.  
 Story points: 1  
 Planned release: Project part 5
 
 US 04.03.01
-As an owner, I want to be notified of a request so that I can immediately know there is a new request for a book.   
+As an owner, I want to be notified of a request so that I can immediately know there is a new request for my book.   
 Story points: 2  
 Planned release: Project part 5
 
@@ -110,7 +110,7 @@ Story points: 1
 Planned release: Project part 5
 
 US 05.04.01
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I can remind me which books I still need to pick up.  
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I can see which books I still need to pick up.  
 Story points: 1  
 Planned release: Project part 5
 
@@ -128,7 +128,7 @@ Story points: 1
 Planned release: Project part 4
 
 US 06.03.01
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I can keep track which book I currently have and have not to return.  
+As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I can keep track which book I currently have and have not returned.  
 Story points: 1  
 Planned release: Project part 4
 
@@ -148,7 +148,7 @@ Planned release: Project part 4
 ### Photographs
 
 US 08.01.01
-As an owner, I want to optionally attach a photograph to a book of mine so that I can provide visual identification of the book.  
+As an owner, I want to optionally attach a photograph to a book of mine so that I can provide a visual representation of the book.  
 Story points: 2   
 Planned release: Project part 4
 
@@ -158,7 +158,7 @@ Story points: 1
 Planned release: Project part 5
 
 US 08.03.01
-As an owner or borrower, I want to view any attached photograph for a book so that I can see what that book looks like.  
+As an owner or borrower, I want to view any attached photograph for a book so that I can see what that the book looks like.  
 Story points: 1  
 Planned release: Project part 4
 
@@ -166,12 +166,12 @@ Planned release: Project part 4
 ### Location
 
 US 09.01.01
-As an owner, I want to specify a geo location on a map of where the borrower can receive a book when I accept the request so that I can let the borrower know where to pick it up.  
+As an owner, I want to specify geolocation on a map of where the borrower can receive a book when I accept the request so that I can let the borrower know where to pick it up.  
 Story points: 3  
 Planned release: Project part 5
 
 US 09.02.01
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing so that I know where to meet the owner.  
+As a borrower, I want to view geolocation of where to receive a book I will be borrowing so that I know where to meet the owner.  
 Story points: 1  
 Planned release: Project part 5
 
@@ -180,7 +180,7 @@ Planned release: Project part 5
 Messaging
 
 US 0w.01.01
-As an owner or a borrower, I want to be able to send messages to user I am cooperating with so that I can coordinate the transaction better.  
+As an owner or a borrower, I want to be able to send messages to a user I am cooperating with so that I can coordinate the transaction better.  
 Story points: 4  
 Planned release: Project part 4
 
