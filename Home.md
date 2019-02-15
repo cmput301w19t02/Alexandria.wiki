@@ -146,6 +146,8 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 
 **User**: [A person or thing that uses](https://www.dictionary.com/browse/user). In the case of our app, a user is a person who uses our app.
 
+**User Profile**: [A user profile is a visual display of personal data associated with a specific user](https://en.wikipedia.org/wiki/User_profile). In our app, a user profile displays a user's unique username and contact information.
+
 **ISBN**: [A unique, internationally utilized number code assigned to books for the purposes of identification and inventory control](https://www.dictionary.com/browse/international-standard-book-number). Our app uses ISBN to uniquely identify books for users to browse.
 
 **Book**: [A handwritten or printed work of fiction or nonfiction, usually on sheets of paper fastened or bound together within covers](https://www.dictionary.com/browse/book).
@@ -160,7 +162,7 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 
 # References
 
-[Dictionary.com](http://dictionary.com)
+[Dictionary.com](http://dictionary.com)  
 [Oxford Dictionary](https://en.oxforddictionaries.com)
 
 ## Related or Competitive Products and Services
