@@ -168,6 +168,16 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 
 **Request**: [The act of asking for something to be given or done](https://www.dictionary.com/browse/request). In the context of our app, borrowers can ask owners to lend them a book. Owners will be notified of requests on the books they own, and can either accept or decline them.
 
+**Search**: [To explore or examine in order to discover](https://www.dictionary.com/browse/search). In the context of our app, search is a term used to describe the act of a user looking for a book to borrow.
+
+**Accept**: [To agree or consent to](https://www.dictionary.com/browse/accept). In our app, accept is an action performed by an owner to allow a borrower to borrow a book.
+
+**Decline**: [To withhold or deny consent to do, enter into or upon, etc.; refuse](https://www.dictionary.com/browse/decline). In our app, decline is an action performed by an owner to deny a borrower's request to borrow a book.
+
+**Photograph**: [A picture produced by photography](https://www.dictionary.com/browse/photograph). In our app, photographs are pictures provided by owners to be attached to books for visual identification.
+
+**Location**: [A place or situation occupied](https://www.dictionary.com/browse/location). In the context of our app, a location is a real world place where an owner and a borrower can meet to deliver a book from one to another.
+
 # References
 
 [Dictionary.com](http://dictionary.com)  
