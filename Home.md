@@ -55,16 +55,18 @@ As a borrower, I want to specify a set of keywords, and search for all books tha
 Story points: 3
 
 US 03.02.01
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  to request a book that my search criteria.
+As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  to request a book that my search criteria.  
 Story points: 2
 
 ### Requesting
 
 US 04.01.01
-As a borrower, I want to request a book that is not currently accepted or borrowed.  to be able to borrow that book.
+As a borrower, I want to request a book that is not currently accepted or borrowed.  to be able to borrow that book.  
+Story points: 2
 
 US 04.02.01
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.  to know the state of my requests.
+Story points: 1
 
 US 04.02.02
 As a borrower, I want to be able to cancel my existing request in case I am not interested in it anymore.
