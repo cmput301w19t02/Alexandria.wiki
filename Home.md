@@ -199,7 +199,7 @@ Planned release: Project part 5
 Project part 4: 28 Story points  
 Project part 5: 21 Story points
 
-Note: some room was left in project part 5 to deal with unforeseen issues and miss-estimates
+Note: Some room was left in project part 5 to deal with unforeseen issues and miss-estimates
 
 ## Glossary
 
