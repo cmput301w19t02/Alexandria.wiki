@@ -2,7 +2,7 @@ Welcome to the Alexandria wiki!
 
 # Requirements Specification
 
-Books
+## Books
 
 US 01.01.01
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). to provide the book description and allow someone to borrow it.  
