@@ -131,10 +131,12 @@ As an owner, I want to optionally attach a photograph to a book of mine.  so tha
 Story points: 2
 
 US 08.02.01
-As an owner, I want to delete any attached photograph for a book of mine.  so that I can remove a picture I do not like.
+As an owner, I want to delete any attached photograph for a book of mine.  so that I can remove a picture I do not like.  
+Story points: 1
 
 US 08.03.01
-As an owner or borrower, I want to view any attached photograph for a book.  so that I can see what that book looks like.
+As an owner or borrower, I want to view any attached photograph for a book.  so that I can see what that book looks like.  
+Story points: 1
 
 
 ### Location
