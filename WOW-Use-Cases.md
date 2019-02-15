@@ -1,6 +1,6 @@
 |                      |                                                                                                                                                                |
 |----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ﻿USE CASE NAME        | SENDMESSAGE                                                                                                                                                    |
+| ﻿USE CASE NAME        | **SENDMESSAGE**                                                                                                                                                    |
 | Participating Actors | User, Lender                                                                                                                                                   |
 | Goal                 | Send Message to Lender                                                                                                                                         |
 | Trigger              | User clicks on the messaging tab and clicks on a chat                                                                                                          |
@@ -18,7 +18,7 @@
 |                      | User types message and presses send                                                                                                                            |
 |                      | Lender recieves notifcation and message                                                                                                                        |
 |                      |                                                                                                                                                                |
-| USE CASE NAME        | BLOCK USER                                                                                                                                                     |
+| USE CASE NAME        | **BLOCKUSER  **                                                                                                                                                   |
 | Participating Actors | User, Lender                                                                                                                                                   |
 | Goal                 | User blocks the lender                                                                                                                                         |
 | Trigger              | User wants to block a lender                                                                                                                                   |
@@ -33,7 +33,7 @@
 |                      | Users clicks block                                                                                                                                             |
 |                      | chat is disabled                                                                                                                                               |
 |                      |                                                                                                                                                                |
-| USE CASE NAME        | Send Image                                                                                                                                                     |
+| USE CASE NAME        | **SendImage **                                                                                                                                                    |
 | Participating Actors | User, Lender                                                                                                                                                   |
 | Goal                 | Send photo to Lender                                                                                                                                           |
 | Trigger              | User clicks on the messaging tab and clicks on a chat                                                                                                          |
@@ -51,7 +51,7 @@
 |                      | User types message and presses send                                                                                                                            |
 |                      | Lender recieves notifcation and message with photo                                                                                                             |
 |                      |                                                                                                                                                                |
-| USE CASE NAME        | search chat                                                                                                                                                    |
+| USE CASE NAME        | **SEARCHCHAT**                                                                                                                                                  |
 | Participating Actors | User                                                                                                                                                           |
 | Goal                 | User finds desired chat                                                                                                                                        |
 | Trigger              | User clicks on the messaging tab and clicks on search tab                                                                                                      |
