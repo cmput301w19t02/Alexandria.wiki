@@ -154,17 +154,17 @@ Planned release: Project part 4
 ### Photographs
 
 US 08.01.01
-As an owner, I want to optionally attach a photograph to a book of mine.  so that I can provide visual identification of the book.  
+As an owner, I want to optionally attach a photograph to a book of mine so that I can provide visual identification of the book.  
 Story points: 2   
 Planned release: Project part 4
 
 US 08.02.01
-As an owner, I want to delete any attached photograph for a book of mine.  so that I can remove a picture I do not like.  
+As an owner, I want to delete any attached photograph for a book of mine so that I can remove a picture I do not like.  
 Story points: 1  
 Planned release: Project part 5
 
 US 08.03.01
-As an owner or borrower, I want to view any attached photograph for a book.  so that I can see what that book looks like.  
+As an owner or borrower, I want to view any attached photograph for a book so that I can see what that book looks like.  
 Story points: 1  
 Planned release: Project part 4
 
@@ -172,12 +172,12 @@ Planned release: Project part 4
 ### Location
 
 US 09.01.01
-As an owner, I want to specify a geo location on a map of where the borrower can receive a book when I accept the request.  so that I can let the borrower know where to pick it up.  
+As an owner, I want to specify a geo location on a map of where the borrower can receive a book when I accept the request so that I can let the borrower know where to pick it up.  
 Story points: 3  
 Planned release: Project part 5
 
 US 09.02.01
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing.  so that I know where to meet the owner.  
+As a borrower, I want to view the geo location of where to receive a book I will be borrowing so that I know where to meet the owner.  
 Story points: 1  
 Planned release: Project part 5
 
