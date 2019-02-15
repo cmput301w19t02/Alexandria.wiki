@@ -56,7 +56,7 @@ Story points: 3
 
 US 03.02.01
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  to request a book that my search criteria.
-
+Story points: 2
 
 ### Requesting
 
