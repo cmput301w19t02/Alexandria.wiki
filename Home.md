@@ -150,6 +150,9 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 
 # References
 
+[Dictionary.com](http://dictionary.com)
+[Oxford Dictionary](https://en.oxforddictionaries.com)
+
 ## Related or Competitive Products and Services
 
 [BookMooch](http://bookmooch.com/)  
