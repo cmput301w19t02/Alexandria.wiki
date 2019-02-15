@@ -102,19 +102,23 @@ Planned release: Project part 5
 
 US 05.01.01
 As an owner, I want to accept a request on one of my books.(Any other requests are declined.)  to let a user borrow it, and decline all other requests on the book automatically.  
-Story points: 2
+Story points: 2  
+Planned release: Project part 5
 
 US 05.02.01
 As an owner, I want to decline a request on one of my books.  to let a borrower know they cannot borrow it.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 US 05.03.01
 As a borrower, I want to be notified of an accepted request.  to immediately know I can borrow the book.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 US 05.04.01
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.  to remind me which books I still need to pick up.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 
 ### Borrowing
