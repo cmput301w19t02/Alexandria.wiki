@@ -13,42 +13,50 @@ Planned release: Project part 4
 
 US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN). to add a book to the system easier.  
-Story points: 3
+Story points: 3  
+Planned release: Project part 4
 
 US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. to know if the book can be requested or borrowed or not.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 4
 
 US 01.04.01
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.  to see who holds my books and be able to change the list.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 4
 
 US 01.05.01
 As an owner, I want to view a list of all my books, filtered by status.  so that my library is organized. 
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 US 01.06.01
 As an owner, I want to view and edit a book description in my books.  to have correct information about the book.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 US 01.07.01
 As an owner, I want to delete a book in my books.  because a book is not longer available.  
-Story points: 1
-
+Story points: 1  
+Planned release: Project part 5
 
 ### User profile
 
 US 02.01.01
 As an owner or borrower, I want a profile with a unique username and my contact information. so other users can contact me.  
-Story points: 3
+Story points: 3  
+Planned release: Project part 4
 
 US 02.02.01
 As an owner or borrower, I want to edit the contact information in my profile.  to provide correct and up-to-date contact information.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 US 02.03.01
 As an owner or borrower, I want to retrieve and show the profile of a presented username.  to be able to access their contact information.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 5
 
 
 ### Searching
