@@ -1,4 +1,4 @@
-## Glossary
+# Glossary
 
 **User**: [A person or thing that uses](https://www.dictionary.com/browse/user). In the case of our app, a user is a person who uses our app.
 
