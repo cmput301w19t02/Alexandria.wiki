@@ -156,13 +156,15 @@ Story points: 1
 Messaging
 
 US 0w.01.01
-As an owner or a borrower, I want to be able to send messages to user I am cooperating with so that I can coordinate the transaction beter.
+As an owner or a borrower, I want to be able to send messages to user I am cooperating with so that I can coordinate the transaction better.  
+Story points: 4
 
 US 0w.02.01
 As an owner or a borrower, I want to be able to block other users so that I can stop communication with disruptive users.
+Story points: 1
 
 
-# Glossary
+## Glossary
 
 **User**: [A person or thing that uses](https://www.dictionary.com/browse/user). In the case of our app, a user is a person who uses our app.
 
@@ -190,7 +192,7 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 
 **Location**: [A place or situation occupied](https://www.dictionary.com/browse/location). In the context of our app, a location is a real world place where an owner and a borrower can meet to deliver a book from one to another.
 
-# References
+## References
 
 [Dictionary.com](http://dictionary.com)  
 [Oxford Dictionary](https://en.oxforddictionaries.com)
@@ -200,7 +202,7 @@ As an owner or a borrower, I want to be able to block other users so that I can 
 [BookMooch](http://bookmooch.com/)  
 [BookCrossing](https://www.bookcrossing.com/)
 
-# License
+## License
 ```
                                  Apache License
                            Version 2.0, January 2004
