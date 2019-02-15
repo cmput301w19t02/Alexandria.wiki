@@ -142,11 +142,13 @@ Planned release: Project part 4
 
 US 07.01.01
 As a borrower, I want to hand over a book I borrowed to the owner by scanning the book ISBN code.  so that I can confirm it is returned.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 4
 
 US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code so that I can automatically confirm it is available.  
-Story points: 1
+Story points: 1  
+Planned release: Project part 4
 
 
 ### Photographs
