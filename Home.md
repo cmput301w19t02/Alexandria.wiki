@@ -1,13 +1,5 @@
 Welcome to the Alexandria wiki!
 
-# Requirements Specification
-
-## Release Planning summary
-Project part 4: 28 Story points  
-Project part 5: 21 Story points
-
-Note: Some room was left in project part 5 to deal with unforeseen issues and miss-estimates
-
 ## Related or Competitive Products and Services
 
 [BookMooch](http://bookmooch.com/)  
