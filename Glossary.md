@@ -1,5 +1,3 @@
-# Glossary
-
 **User**: [A person or thing that uses](https://www.dictionary.com/browse/user). In the case of our app, a user is a person who uses our app.
 
 **User Profile**: [A user profile is a visual display of personal data associated with a specific user](https://en.wikipedia.org/wiki/User_profile). In our app, a user profile displays a user's unique username and contact information.
