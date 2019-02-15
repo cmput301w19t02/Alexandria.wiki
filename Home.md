@@ -63,11 +63,13 @@ Planned release: Project part 5
 
 US 03.01.01
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. to find available books that match my description.  
-Story points: 3
+Story points: 3  
+Planned release: Project part 4
 
 US 03.02.01
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  to request a book that my search criteria.   
-Story points: 2
+Story points: 2  
+Planned release: Project part 4
 
 ### Requesting
 
