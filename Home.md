@@ -17,7 +17,7 @@ As an owner or borrower, I want a book to have a status of one of: available, re
 Story points: 1
 
 US 01.04.01
-As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.  to see who holds my books and be able to change the list.
+As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.  to see who holds my books and be able to change the list.  
 Story points: 1
 
 US 01.05.01
@@ -25,11 +25,11 @@ As an owner, I want to view a list of all my books, filtered by status.  so that
 Story points: 1
 
 US 01.06.01
-As an owner, I want to view and edit a book description in my books.  to have correct information about the book.
+As an owner, I want to view and edit a book description in my books.  to have correct information about the book.  
 Story points: 1
 
 US 01.07.01
-As an owner, I want to delete a book in my books.  because a book is not longer available.
+As an owner, I want to delete a book in my books.  because a book is not longer available.  
 Story points: 1
 
 
