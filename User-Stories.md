@@ -193,5 +193,6 @@ Planned release: Project part 5
 Project part 4: 29 Story points  
 Project part 5: 22 Story points
 
+Also see: https://github.com/cmput301w19t02/Alexandria/milestones  
 Note: Some room was left in project part 5 to deal with unforeseen issues and miss-estimates  
 Note: More difficult issues were prioritized for project part 4
