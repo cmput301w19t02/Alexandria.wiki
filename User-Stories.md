@@ -180,7 +180,7 @@ Planned release: Project part 5
 Messaging
 
 US 0w.01.01
-As an owner or a borrower, I want to be able to send messages to a user I am cooperating with so that I can coordinate the transaction better.  
+As an owner or a borrower, I want to be able to send messages, photos and geolocation to a user I am cooperating with so that I can coordinate the transaction better.  
 Story points: 4  
 Planned release: Project part 4
 
