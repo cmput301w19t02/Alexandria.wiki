@@ -6,12 +6,15 @@ Books
 
 US 01.01.01
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). to provide the book description and allow someone to borrow it.
+Story points: 1
 
 US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN). to add a book to the system easier.
+Story points: 2
 
 US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. to know if the book can be requested or borrowed or not.
+Story points: 1
 
 US 01.04.01
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.  to see who holds my books and be able to change the list.
