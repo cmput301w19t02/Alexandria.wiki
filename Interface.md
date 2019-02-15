@@ -15,7 +15,7 @@
 ### Book Image
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/image_view.png)
 ### Borrower Notification
-![]https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/notification.png()
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Notification.png)
 ### Loaner Notification
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Notification%20-%201.png)
 ### Library Screen
