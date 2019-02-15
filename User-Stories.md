@@ -191,7 +191,7 @@ Planned release: Project part 5
 
 ## Release Planning summary
 Project part 4: 28 Story points  
-Project part 5: 21 Story points
+Project part 5: 22 Story points
 
 Note: Some room was left in project part 5 to deal with unforeseen issues and miss-estimates
 Note: More difficult issues were prioritized for project part 4
