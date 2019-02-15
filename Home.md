@@ -27,7 +27,7 @@ Story points: 1
 Planned release: Project part 4
 
 US 01.05.01
-As an owner, I want to view a list of all my books, filtered by status so that I can that my library is organized. 
+As an owner, I want to view a list of all my books, filtered by status so that I can that my library is organized.  
 Story points: 1  
 Planned release: Project part 5
 
