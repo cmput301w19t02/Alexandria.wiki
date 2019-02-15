@@ -160,7 +160,7 @@ As an owner or a borrower, I want to be able to send messages to user I am coope
 Story points: 4
 
 US 0w.02.01
-As an owner or a borrower, I want to be able to block other users so that I can stop communication with disruptive users.
+As an owner or a borrower, I want to be able to block other users so that I can stop communication with disruptive users.  
 Story points: 1
 
 
