@@ -1,5 +1,3 @@
-# User Stories
-
 ### Books
 
 US 01.01.01
