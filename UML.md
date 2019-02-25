@@ -2,7 +2,7 @@
 
 ## Controllers
 
-![CONTROLLER's Class Diagram](https://cdn.discordapp.com/attachments/532365699746627586/549054217092857856/CONTROLLERs_Class_Diagram.png)
+![CONTROLLER's Class Diagram](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/uml/class_diagrams/MODEL's%20Class%20Diagram.png)
 
 ## Models
-![MODEL's Class Diagram](https://cdn.discordapp.com/attachments/532365699746627586/549054222575075329/MODELs_Class_Diagram.png)
+![MODEL's Class Diagram](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/uml/class_diagrams/MODEL's%20Class%20Diagram.png)
