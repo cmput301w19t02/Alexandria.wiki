@@ -27,12 +27,18 @@ Android Retrofuture is licensed under the GNU General Public License, version 2,
 No changes were made    
 JUnit is licences under Eclipse Public License 1.0    
 [LICENSE](https://github.com/junit-team/junit4/blob/master/LICENSE-junit.txt)   
-[SOURCE](https://github.com/junit-team/junit4)   
+[SOURCE](https://github.com/junit-team/junit4)
+
+###RecyclerView
+No changes were made
+RecyclerView is licensed under the Apache License 2.0 license
+[LICENSE](https://github.com/googlesamples/android-RecyclerView/blob/master/LICENSE)
+[SOURCE](https://github.com/googlesamples/android-RecyclerView) 
 
 ## Included in source
 
 ### Search index listener    
 Located at Alexandria/functions/search/index.js    
 Based on [this](https://www.algolia.com/doc/guides/sending-and-managing-data/send-and-update-your-data/tutorials/firebase-algolia/#ongoing-live-sync-to-algolia)    
-Algolia Search Client Javascript SDK and documentation are licensed under the MIT license    
+Algolia Search Client Javascript SDK and documentation is licensed under the MIT license    
 [LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)    
