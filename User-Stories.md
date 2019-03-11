@@ -48,12 +48,12 @@ Planned release: Project part 4
 US 02.02.01
 As an owner or borrower, I want to edit the contact information in my profile so that I can provide correct and up-to-date contact information.  
 Story points: 1  
-Planned release: Project part 5
+Planned release: Project part 4
 
 US 02.03.01
 As an owner or borrower, I want to retrieve and show the profile of a presented username so that I can be able to access their contact information.  
 Story points: 1  
-Planned release: Project part 5
+Planned release: Project part 4
 
 
 ### Searching
@@ -123,12 +123,12 @@ Planned release: Project part 5
 US 06.01.01
 As an owner, I want to hand over a book by scanning the book's ISBN code and denoting the book as borrowed so I do not have to manually change the status of the book.  
 Story points: 1  
-Planned release: Project part 4
+Planned release: Project part 5
 
 US 06.02.01
 As a borrower, I want to receive an accepted book by scanning the book ISBN code so that I can confirm I have borrowed it.  
 Story points: 1  
-Planned release: Project part 4
+Planned release: Project part 5
 
 US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I can keep track which book I currently have and have not returned.  
@@ -140,12 +140,12 @@ Planned release: Project part 4
 US 07.01.01
 As a borrower, I want to hand over a book I borrowed to the owner by scanning the book ISBN code so that I can confirm it is returned.  
 Story points: 1  
-Planned release: Project part 4
+Planned release: Project part 5
 
 US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code so that I can automatically confirm it is available.  
 Story points: 1  
-Planned release: Project part 4
+Planned release: Project part 5
 
 
 ### Photographs
