@@ -115,7 +115,7 @@ Planned release: Project part 5
 US 05.04.01
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I can see which books I still need to pick up.  
 Story points: 1  
-Planned release: Project part 5
+Planned release: Project part 4
 
 
 ### Borrowing
@@ -193,8 +193,8 @@ Story points: 1
 Planned release: Project part 5
 
 ## Release Planning summary
-Project part 4: 24 Story points  
-Project part 5: 27 Story points
+Project part 4: 25 Story points  
+Project part 5: 26 Story points
 
 Also see: [Milestones](https://github.com/cmput301w19t02/Alexandria/milestones)  
 Note: Some room was left in project part 5 to deal with unforeseen issues and miss-estimates  
