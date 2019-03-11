@@ -13,7 +13,7 @@ No changes were made
 [LICENSE](https://github.com/google/gson/blob/master/LICENSE)  
 
 ### AndroidX     
-Android X is Apache the Apache License 2.0 license   
+AndroidX is Apache the Apache License 2.0 license   
 No changes were made     
 [LICENSE](https://android.googlesource.com/platform/frameworks/support/+/androidx-master-dev/LICENSE.txt)     
 
