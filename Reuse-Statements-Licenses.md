@@ -12,10 +12,10 @@ GSON is licensed under the Apache License 2.0 license
 No changes were made   
 [LICENSE](https://github.com/google/gson/blob/master/LICENSE)  
 
-### AndroidX
-Android X is Apache the Apache License 2.0 license 
-No changes were made
-[LICENSE](https://android.googlesource.com/platform/frameworks/support/+/androidx-master-dev/LICENSE.txt)  
+### AndroidX     
+Android X is Apache the Apache License 2.0 license   
+No changes were made     
+[LICENSE](https://android.googlesource.com/platform/frameworks/support/+/androidx-master-dev/LICENSE.txt)     
 
 ### Algolia Client Android
 Algolia Client Android SDK is licensed under the MIT license    
