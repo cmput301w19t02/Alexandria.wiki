@@ -70,7 +70,7 @@ Based on
 The code samples are licensed under the Apache 2.0 License  
 [LICENSE](https://www.apache.org/licenses/LICENSE-2.0)
 
-### handler Refreshing RecyclerViewAdapter
+### Handler Refreshing Lists in RecyclerViewAdapters
 Located at java/ca.ualberta.CMPUT3012019t02.alexandria/fragment/MessageFragment.java
 other instances of the use of this Handler also extend from this source
 based on
