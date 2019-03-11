@@ -25,7 +25,7 @@ Android Retrofuture is licensed under the GNU General Public License, version 2,
 
 ## Included in source
 
-### Search index listener
-Located at Alexandria/functions/search/index.js
-Based on [this](https://www.algolia.com/doc/guides/sending-and-managing-data/send-and-update-your-data/tutorials/firebase-algolia/#ongoing-live-sync-to-algolia)
-[LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)
+### Search index listener    
+Located at Alexandria/functions/search/index.js    
+Based on [this](https://www.algolia.com/doc/guides/sending-and-managing-data/send-and-update-your-data/tutorials/firebase-algolia/#ongoing-live-sync-to-algolia)    
+[LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)    
