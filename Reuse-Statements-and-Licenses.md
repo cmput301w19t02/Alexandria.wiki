@@ -63,5 +63,5 @@ Based on [this](https://youtu.be/T_QfRU-A3s4)
 
 ### Downloading / Uploading / Deleting Data to and from Firebase Storage
 Located at Alexandria/app/src/main/java/ca/ualberta/CMPUT3012019T02/alexandria/controller/ImageController.java  
-Based on [1](https://firebase.google.com/docs/storage/android/download-files#download_to_a_local_file) [2](https://firebase.google.com/docs/storage/android/upload-files#upload_from_data_in_memory) [3](https://firebase.google.com/docs/storage/android/delete-files#delete_a_file)
+Based on [1](https://firebase.google.com/docs/storage/android/download-files#download_to_a_local_file) [2](https://firebase.google.com/docs/storage/android/upload-files#upload_from_data_in_memory) [3](https://firebase.google.com/docs/storage/android/delete-files#delete_a_file)  
 [LICENSE](https://www.apache.org/licenses/LICENSE-2.0)
