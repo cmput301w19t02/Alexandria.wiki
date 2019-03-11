@@ -29,7 +29,7 @@ JUnit is licences under Eclipse Public License 1.0
 [LICENSE](https://github.com/junit-team/junit4/blob/master/LICENSE-junit.txt)   
 [SOURCE](https://github.com/junit-team/junit4)
 
-###RecyclerView
+### RecyclerView
 No changes were made
 RecyclerView is licensed under the Apache License 2.0 license
 [LICENSE](https://github.com/googlesamples/android-RecyclerView/blob/master/LICENSE)
