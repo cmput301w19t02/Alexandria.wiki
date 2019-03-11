@@ -11,7 +11,7 @@ Planned release: Project part 4
 US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN) so that I can add a book to the system easier.  
 Story points: 3  
-Planned release: Project part 4
+Planned release: Project part 5
 
 US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed so that I can know if the book can be requested or borrowed or not.  
@@ -78,7 +78,7 @@ Planned release: Project part 4
 US 04.02.01
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username so that I can know the state of my requests.  
 Story points: 1  
-Planned release: Project part 5
+Planned release: Project part 4
 
 US 04.02.02
 As a borrower, I want to be able to cancel my existing request so that I can let the owner know I am not interested in it anymore.  
@@ -193,8 +193,8 @@ Story points: 1
 Planned release: Project part 5
 
 ## Release Planning summary
-Project part 4: 29 Story points  
-Project part 5: 22 Story points
+Project part 4: 28 Story points  
+Project part 5: 23 Story points
 
 Also see: [Milestones](https://github.com/cmput301w19t02/Alexandria/milestones)  
 Note: Some room was left in project part 5 to deal with unforeseen issues and miss-estimates  
