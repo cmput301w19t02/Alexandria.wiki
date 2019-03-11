@@ -1,3 +1,6 @@
+## Tracking
+User stories are tracked by [GitHub Projects](https://github.com/cmput301w19t02/Alexandria/projects)
+
 ### Books
 
 US 01.01.01
