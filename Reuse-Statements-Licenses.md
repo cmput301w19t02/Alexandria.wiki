@@ -23,6 +23,12 @@ Android Retrofuture is licensed under the GNU General Public License, version 2,
 [LICENSE](https://github.com/retrostreams/android-retrofuture/blob/master/GPL_ClasspathException)   
 [SOURCE](https://github.com/retrostreams/android-retrofuture)   
 
+### JUnit
+No changes were made
+JUnit is licences under Eclipse Public License 1.0
+[LICENSE](https://github.com/junit-team/junit4/blob/master/LICENSE-junit.txt)
+[SOURCE](https://github.com/junit-team/junit4)
+
 ## Included in source
 
 ### Search index listener    
