@@ -3,17 +3,17 @@
 ## Dependencies  
 
 ### Firebase SDK   
-The Firebase SDK in licensed under the Apache License 2.0 license   
+The Firebase SDK is licensed under the Apache License 2.0 license   
 No changes were made   
 [LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE)  
 
 ### GSON  
-GSON in licensed under the Apache License 2.0 license   
+GSON is licensed under the Apache License 2.0 license   
 No changes were made   
 [LICENSE](https://github.com/google/gson/blob/master/LICENSE)  
 
 ### Algolia Client Android
-Algolia Client Android SDK in licensed under the MIT license    
+Algolia Client Android SDK is licensed under the MIT license    
 No changes were made     
 [LICENSE](https://github.com/algolia/algoliasearch-client-android/blob/master/LICENSE)   
 
@@ -28,4 +28,5 @@ Android Retrofuture is licensed under the GNU General Public License, version 2,
 ### Search index listener    
 Located at Alexandria/functions/search/index.js    
 Based on [this](https://www.algolia.com/doc/guides/sending-and-managing-data/send-and-update-your-data/tutorials/firebase-algolia/#ongoing-live-sync-to-algolia)    
+Algolia Search Client Javascript SDK and documentation is licensed under the MIT license    
 [LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)    
