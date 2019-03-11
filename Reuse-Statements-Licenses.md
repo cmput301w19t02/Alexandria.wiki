@@ -13,12 +13,12 @@ No changes were made
 [LICENSE](https://github.com/google/gson/blob/master/LICENSE)  
 
 ### Algolia Client Android
-Algolia Client Android SDK in licensed under the MIT license   
-No changes were made   
-[LICENSE](https://github.com/algolia/algoliasearch-client-android/blob/master/LICENSE)  
+Algolia Client Android SDK in licensed under the MIT license    
+No changes were made     
+[LICENSE](https://github.com/algolia/algoliasearch-client-android/blob/master/LICENSE)   
 
-### Android Retrofuture
-No changes were made   
-Android Retrofuture is licensed under the GNU General Public License, version 2, with the Classpath Exception
-[LICENSE](https://github.com/retrostreams/android-retrofuture/blob/master/GPL_ClasspathException) 
-[SOURCE](https://github.com/retrostreams/android-retrofuture)
+### Android Retrofuture   
+No changes were made    
+Android Retrofuture is licensed under the GNU General Public License, version 2, with the Classpath Exception  
+[LICENSE](https://github.com/retrostreams/android-retrofuture/blob/master/GPL_ClasspathException)   
+[SOURCE](https://github.com/retrostreams/android-retrofuture)   
