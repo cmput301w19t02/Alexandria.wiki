@@ -10,4 +10,4 @@ No changes we made
 ### Firebase SDK   
 GSON in licensed under the Apache License 2.0 license   
 No changes we made   
-[LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE)  
+[LICENSE](https://github.com/google/gson/blob/master/LICENSE)  
