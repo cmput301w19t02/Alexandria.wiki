@@ -46,4 +46,17 @@ RecyclerView is licensed under the Apache License 2.0 license
 Located at Alexandria/functions/search/index.js    
 Based on [this](https://www.algolia.com/doc/guides/sending-and-managing-data/send-and-update-your-data/tutorials/firebase-algolia/#ongoing-live-sync-to-algolia)    
 Algolia Search Client Javascript SDK and documentation is licensed under the MIT license    
-[LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)    
+[LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)
+
+### Tab Fragments
+Located at java/ca.ualberta.CMPUT3012019t02.alexandria/fragment/exchange/ExchangeFragment.java    
+and java/ca.ualberta.CMPUT3012019t02.alexandria/fragment/exchange/LibraryFragment.java    
+Based on [this](https://youtu.be/bNpWGI_hGGg)    
+
+### Bottom Navigation Drawer
+Located at java/ca.ualberta.CMPUT3012019t02.alexandria/activity/MainActivity.java       
+Based on [this](https://www.youtube.com/watch?v=jpaHMcQDaDg)    
+
+### RecyclerViewAdapter
+Located at java/ca.ualberta.CMPUT3012019t02.alexandria/model/BookRecyclerViewAdapter       
+Based on [this](https://youtu.be/T_QfRU-A3s4)       
