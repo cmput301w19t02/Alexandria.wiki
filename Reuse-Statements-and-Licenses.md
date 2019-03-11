@@ -74,7 +74,6 @@ The code samples are licensed under the Apache 2.0 License
 Located at java/ca.ualberta.CMPUT3012019t02.alexandria/fragment/MessageFragment.java
 other instances of the use of this Handler also extend from this source
 based on
-[https://stackoverflow.com/questions/37404521/how-to-make-listview-to-refresh-after-every-5-sec-when-data-come-from-a-server] 
-(https://stackoverflow.com/questions/37404521/how-to-make-listview-to-refresh-after-every-5-sec-when-data-come-from-a-server)
+[https://stackoverflow.com/questions/37404521/how-to-make-listview-to-refresh-after-every-5-sec-when-data-come-from-a-server](https://stackoverflow.com/questions/37404521/how-to-make-listview-to-refresh-after-every-5-sec-when-data-come-from-a-server)
 The code sample is licensed under the MIT License.
 [LICENSE](https://opensource.org/licenses/MIT)
