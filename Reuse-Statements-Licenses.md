@@ -22,3 +22,10 @@ No changes were made
 Android Retrofuture is licensed under the GNU General Public License, version 2, with the Classpath Exception  
 [LICENSE](https://github.com/retrostreams/android-retrofuture/blob/master/GPL_ClasspathException)   
 [SOURCE](https://github.com/retrostreams/android-retrofuture)   
+
+## Included in source
+
+### Search index listener
+Located at Alexandria/functions/search/index.js
+Based on [this](https://www.algolia.com/doc/guides/sending-and-managing-data/send-and-update-your-data/tutorials/firebase-algolia/#ongoing-live-sync-to-algolia)
+[LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)
