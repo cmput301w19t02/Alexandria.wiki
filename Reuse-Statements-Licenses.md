@@ -34,5 +34,5 @@ JUnit is licences under Eclipse Public License 1.0
 ### Search index listener    
 Located at Alexandria/functions/search/index.js    
 Based on [this](https://www.algolia.com/doc/guides/sending-and-managing-data/send-and-update-your-data/tutorials/firebase-algolia/#ongoing-live-sync-to-algolia)    
-Algolia Search Client Javascript SDK and documentation is licensed under the MIT license    
+Algolia Search Client Javascript SDK and documentation are licensed under the MIT license    
 [LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)    
