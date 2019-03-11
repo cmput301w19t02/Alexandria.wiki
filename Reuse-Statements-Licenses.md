@@ -1,7 +1,7 @@
 # Reuse Statements and Licenses
 
-## Dependencies
-### Firebase SDK
-The Firebase SDK in licensed under the Apache License 2.0 license
-No changes we made
-[LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE)
+## Dependencies  
+### Firebase SDK   
+The Firebase SDK in licensed under the Apache License 2.0 license   
+No changes we made   
+[LICENSE](https://github.com/firebase/firebase-android-sdk/blob/master/LICENSE)  
