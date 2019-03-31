@@ -19,21 +19,13 @@
 ### Loaner Notification
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Notification%20-%201.png)
 ### Library Screen
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/library.png)
-### Book in User's Library Screen
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/book_desc.png)
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/library_all.png)
 ### Edit Book
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/editBook.png)
-### Edit Book Screen
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/edit_book_desc.png)
-### Add Book Screen
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/add_book.png)
-### Add Book Screen with Add Photo Menu
-![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/edit_book_photo.png)
 ### Delete Book Warning
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/deleteBookWarning.png)
 ### Cancel Request Warning
-![](httphttps://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/cancelRequestWarning.png)
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/cancelRequestWarning.png)
 ### Cancel Order Warning
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/cancelOrderWarning.png)
 ### Borrowed Book
@@ -43,11 +35,11 @@
 ### My Book Info
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/bookDescription.png)
 ### My Book Info: User Menu Open
-![](hhttps://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/bookInfoMenuOpen.png)
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/bookInfoMenuOpen.png)
 ### My Book Info: Menu Open
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/YourBookMenuOpen.png)
 ### Add Book
-![](hhttps://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/addBook.png)
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/addBook.png)
 ### Add Book: Menu Open
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/AddBookPhotoMenuOpen.png)
 ### Add Photo
@@ -81,7 +73,7 @@
 ### View Book Image
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/BookImage.png)
 ### Search
-![] (https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Search.png)
+![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/Search.png)
 ### Search Result
 ![](https://github.com/cmput301w19t02/Alexandria/blob/master/doc/commented_ui/BookCatalogue.png)
 ### Available Book: Menu Open
