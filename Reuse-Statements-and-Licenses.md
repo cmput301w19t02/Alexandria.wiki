@@ -48,6 +48,12 @@ Based on [this](https://www.algolia.com/doc/guides/sending-and-managing-data/sen
 Algolia Search Client Javascript SDK and documentation is licensed under the MIT license    
 [LICENSE](https://github.com/algolia/algoliasearch-client-javascript/blob/develop/LICENSE.txt)
 
+### Notification firebase function    
+Located at Alexandria/functions/notifications/functions/index.js    
+Based on [this](https://github.com/firebase/functions-samples/blob/master/fcm-notifications/functions/index.js)    
+Firebase Function Samples is licensed under the Apache License 2.0 license     
+[LICENSE](https://github.com/firebase/functions-samples/blob/Node-8/LICENSE)   
+
 ### Tab Fragments
 Located at java/ca.ualberta.CMPUT3012019t02.alexandria/fragment/exchange/ExchangeFragment.java    
 and java/ca.ualberta.CMPUT3012019t02.alexandria/fragment/exchange/LibraryFragment.java    
