@@ -46,6 +46,12 @@ ZXing is licensed under the Apache License, Version 2.0
 [LICENSE](https://github.com/dm77/barcodescanner/blob/master/LICENSE)    
 [SOURCE](https://github.com/dm77/barcodescanner)    
 
+### Google Books API
+No changes were made       
+Google Books API is licensed under the Apache License, Version 2.0
+[LICENSE](https://www.apache.org/licenses/LICENSE-2.0)
+[SOURCE[(https://developers.google.com/books/docs/v1/reference/bookshelves)
+
 ## Included in source
 
 ### Search index listener    
