@@ -56,7 +56,7 @@ Firebase Function Samples is licensed under the Apache License 2.0 license
 
 ### Notification service    
 Located at Alexandria\app\src\main\java\ca\ualberta\CMPUT3012019T02\alexandria\service\NotificationService.java   
-Based on [this](https://stackoverflow.com/questions/16045722/notification-not-showing) and [this](https://github.com/firebase/quickstart-android/blob/d307afe958a672bebdf3394c10017cc671c027e2/messaging/app/src/main/java/com/google/firebase/quickstart/fcm/java/MyFirebaseMessagingService.java)
+Based on [this](https://stackoverflow.com/questions/16045722/notification-not-showing) and [this](https://github.com/firebase/quickstart-android/blob/d307afe958a672bebdf3394c10017cc671c027e2/messaging/app/src/main/java/com/google/firebase/quickstart/fcm/java/MyFirebaseMessagingService.java)          
 Stackoverflow code samples are licensed under the MIT License.   
 [LICENSE](https://opensource.org/licenses/MIT)      
 Firebase quickstart android is licensed under the Apache License 2.0 license    
