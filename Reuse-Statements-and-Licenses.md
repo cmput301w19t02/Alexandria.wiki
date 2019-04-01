@@ -72,8 +72,12 @@ Located at java/ca.ualberta.CMPUT3012019t02.alexandria/activity/MainActivity.jav
 Based on [this](https://www.youtube.com/watch?v=jpaHMcQDaDg)    
 
 ### RecyclerViewAdapter
-Located at java/ca.ualberta.CMPUT3012019t02.alexandria/model/BookRecyclerViewAdapter       
-Based on [this](https://youtu.be/T_QfRU-A3s4)       
+Located at java/ca.ualberta.CMPUT3012019t02.alexandria/adapter/BookRecyclerViewAdapter       
+Based on [this](https://youtu.be/T_QfRU-A3s4)    
+
+### RecyclerView Ellipses Object    
+Located in java/ca.ualberta.CMPUT3012019t02.alexandria/model/holder/UserViewHolder       
+Based on [this](https://stackoverflow.com/questions/30284067/handle-button-click-inside-a-row-in-recyclerview)     
 
 ### Downloading / Uploading / Deleting Data to and from Firebase Storage
 Located at Alexandria/app/src/main/java/ca/ualberta/CMPUT3012019T02/alexandria/controller/ImageController.java  
