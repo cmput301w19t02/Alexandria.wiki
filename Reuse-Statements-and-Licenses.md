@@ -110,4 +110,11 @@ The code sample is licensed under the MIT License.
 ### Request permissions for camera
 Located [here](https://github.com/cmput301w19t02/Alexandria/blob/f2bacdec0636189599e574ab0afd94739148b804/app/src/main/java/ca/ualberta/CMPUT3012019T02/alexandria/activity/ISBNLookup.java)     
 Based on: [this](https://stackoverflow.com/questions/35484767/activitycompat-requestpermissions-not-showing-dialog-box)     
-The code sample is licensed under the MIT License. [LICENSE](https://opensource.org/licenses/MIT) 
+The code sample is licensed under the MIT License.     
+[LICENSE](https://opensource.org/licenses/MIT)     
+
+### Location Activity
+Located in alexandria\activity\LocationActivity     
+Modified version of https://github.com/googlemaps/android-samples/blob/master/tutorials/CurrentPlaceDetailsOnMap/app/src/main/java/com/example/currentplacedetailsonmap/MapsActivityCurrentPlace.java      
+The code sample is licensed under the Apache 2.0 license.     
+[LICENSE](https://www.apache.org/licenses/LICENSE-2.0)
