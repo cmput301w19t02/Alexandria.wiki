@@ -52,7 +52,15 @@ Algolia Search Client Javascript SDK and documentation is licensed under the MIT
 Located at Alexandria/functions/notifications/functions/index.js    
 Based on [this](https://github.com/firebase/functions-samples/blob/master/fcm-notifications/functions/index.js)    
 Firebase Function Samples is licensed under the Apache License 2.0 license     
-[LICENSE](https://github.com/firebase/functions-samples/blob/Node-8/LICENSE)   
+[LICENSE](https://github.com/firebase/functions-samples/blob/Node-8/LICENSE)  
+
+### Notification service    
+Located at Alexandria\app\src\main\java\ca\ualberta\CMPUT3012019T02\alexandria\service\NotificationService.java   
+Based on [this](https://stackoverflow.com/questions/16045722/notification-not-showing) and [this](https://github.com/firebase/quickstart-android/blob/d307afe958a672bebdf3394c10017cc671c027e2/messaging/app/src/main/java/com/google/firebase/quickstart/fcm/java/MyFirebaseMessagingService.java)
+Stackoverflow code samples are licensed under the MIT License.   
+[LICENSE](https://opensource.org/licenses/MIT)      
+Firebase quickstart android is licensed under the Apache License 2.0 license    
+[LICENSE](https://github.com/firebase/quickstart-android/blob/d307afe958a672bebdf3394c10017cc671c027e2/LICENSE)   
 
 ### Tab Fragments
 Located at java/ca.ualberta.CMPUT3012019t02.alexandria/fragment/exchange/ExchangeFragment.java    
