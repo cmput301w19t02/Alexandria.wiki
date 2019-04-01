@@ -41,10 +41,10 @@ RecyclerView is licensed under the Apache License 2.0 license
 [SOURCE](https://github.com/googlesamples/android-RecyclerView) 
 
 ### ZXing
-No changes made
-ZXing is licensed under the Apache License, Version 2.0
-[LICENSE](https://github.com/dm77/barcodescanner/blob/master/LICENSE)
-[SOURCE](https://github.com/dm77/barcodescanner)
+No changes were made    
+ZXing is licensed under the Apache License, Version 2.0    
+[LICENSE](https://github.com/dm77/barcodescanner/blob/master/LICENSE)    
+[SOURCE](https://github.com/dm77/barcodescanner)    
 
 ## Included in source
 
