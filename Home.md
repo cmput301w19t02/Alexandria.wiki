@@ -1,7 +1,7 @@
 Welcome to the Alexandria wiki!
 
 ## Promotional Video
-[Click here](https://youtu.be/NRW7Hp3ploQ)
+[Click here](https://www.youtube.com/watch?v=8pR5hFpRAhQ)
 
 
 ## Related or Competitive Products and Services
