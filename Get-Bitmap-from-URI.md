@@ -1,0 +1,2 @@
+Located in alexandria\activity\EditMyProfileActivity.java and alexandria\activity\myBook\EditBookActivity.java
+Based on: https://stackoverflow.com/questions/13023788/how-to-load-an-image-in-image-view-from-gallery
